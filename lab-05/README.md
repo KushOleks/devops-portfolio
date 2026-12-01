@@ -125,3 +125,14 @@ docker buildx imagetools inspect ghcr.io/kusholeks/wishlist-ui:1.0.0
 вразливостей. Docker образи доступні публічно без особистого токена.
 Встановлений Compose 5.0.2 на Mac мав panic при завершенні watch через Ctrl+C;
 синхронізація, HMR і rebuild перед цим пройшли. Production після перевірок healthy.
+
+## Уточнення доказів завдання №5
+
+Навмисно змінено bind API з `0.0.0.0` на `127.0.0.1` усередині контейнера.
+Окремо оформлено конфігурацію поломки, команди діагностики та повторне відтворення
+«HTTP 200 → відсутність зовнішньої відповіді при healthy API → HTTP 200 після виправлення».
+Робочий стек і його база не змінювалися.
+
+- [Конфігурація навмисної поломки](https://github.com/KushOleks/withlist-api/blob/main/compose.diagnostic-loopback.yaml).
+- [Реальний журнал повторного відтворення](https://github.com/KushOleks/withlist-api/blob/main/docs/containers-assets/diagnostic-proof.txt).
+- [Пояснення та покроковий показ завдання №5](https://github.com/KushOleks/withlist-api/blob/main/docs/containers.md#завдання-5--діагностика-невідомої-поломки).
