@@ -62,7 +62,7 @@ reviews і production approvals. Дані staging/prod налаштовані в
 Вибірковий моніторинг не є гарантією безперервного uptime; помилки не приховано.
 Тимчасовий probe зупинений, staging Redis відновлений.
 
-## Де показати на GitHub
+## GitHub
 
 - [Повний DEPLOY.md](https://github.com/KushOleks/withlist-api/blob/main/DEPLOY.md).
 - [API delivery](https://github.com/KushOleks/withlist-api/actions/workflows/deploy.yml)
